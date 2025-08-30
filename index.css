@@ -1,0 +1,30 @@
+h1 {
+    text-align: center;
+    
+
+}
+body{
+    font-family:Arial;
+    margin: 50px;
+}
+h2 {
+    margin: 0px;
+}
+.m {
+    background-color: 111;
+    color: aliceblue;
+    padding: 50px;
+    margin: 25px;
+    border-radius: 9px;
+}
+.n {
+    color: rgb(212, 151, 17);
+}
+a {
+    color: rgb(73, 71, 67);
+    background:  rgb(212, 151, 17);
+    padding: 9px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 0px px;
+}
